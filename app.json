@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Thys Wood Design",
+    "slug": "twd-pricing-dashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDF8F3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.thyswooddesign.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FDF8F3"
+      },
+      "package": "com.thyswooddesign.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite"
+    ],
+    "scheme": "thyswooddesign",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "googleClientIdAndroid": "",
+      "googleClientIdIos": "",
+      "googleClientIdWeb": "",
+      "sheetsSpreadsheetId": "1mNRmar2XOLnnN_JoOfq1DSvNBiErp7zptHdh0_IM9nE"
+    }
+  }
+}
